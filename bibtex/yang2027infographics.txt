@@ -1,0 +1,6 @@
+@inproceedings{yang2027infographics,
+   title={Infographics as a Visual Language: Learning through Context and Reconstruction},
+   author={Jinrui Yang and Xueqing Deng and Yuanze Lin and Zhuohao Li and Steve Yves and Cihang Xie and Yuyin Zhou and Yu Tian},
+   booktitle={International Conference on Learning Representations (ICLR)},
+   year={2027}
+}
